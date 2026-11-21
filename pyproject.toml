@@ -1,0 +1,34 @@
+[build-system]
+requires = ["maturin>=1.10,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "pgkeel"
+dynamic = ["version"]
+description = "Blazing-fast, zero-Lisp Rust pgloader replacement: migrate SQLite, MySQL/MariaDB, CSV, JSONL, and Parquet into PostgreSQL with DDL translation, parallel COPY, sequence reset, and verification."
+readme = "README.md"
+license = { text = "MIT OR Apache-2.0" }
+authors = [{ name = "Robert Guss" }]
+requires-python = ">=3.9"
+keywords = ["postgres", "pgloader", "migration", "sqlite", "mysql", "parquet", "copy", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Rust",
+    "Programming Language :: Python :: 3",
+    "Topic :: Database",
+]
+
+[project.urls]
+Homepage = "https://github.com/robertguss/pgkeel"
+Repository = "https://github.com/robertguss/pgkeel"
+Issues = "https://github.com/robertguss/pgkeel/issues"
+
+[tool.maturin]
+bindings = "bin"
+features = ["vendored-tls"]
+compatibility = "pypi"
+strip = true
