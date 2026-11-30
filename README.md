@@ -1,3 +1,8 @@
+> **Archived — Consolidated into `robertguss/keel-stack`**
+>
+> `pgkeel` now lives in the unified [`keel-stack`](https://github.com/robertguss/keel-stack/tree/main/crates/pgkeel) monorepo as **`keel pg`**.
+> Install the single `keel` binary from [keel.robertguss.com](https://keel.robertguss.com/) — and run `keel shims install` if you want to keep invoking `pgkeel` directly via multi-call symlink.
+
 # ⚓ pgkeel
 
 [![CI](https://github.com/robertguss/pgkeel/actions/workflows/ci.yml/badge.svg)](https://github.com/robertguss/pgkeel/actions/workflows/ci.yml)
